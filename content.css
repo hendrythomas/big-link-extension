@@ -1,0 +1,45 @@
+:root {
+  --link-preview-background-l:  white;
+  --link-preview-text-l:        #808080;
+  --link-preview-text-domain-l: black;
+  --link-preview-background-d:  #202020;
+  --link-preview-text-d:        #A0A0A0;
+  --link-preview-text-domain-d: white;
+}
+
+#link-preview {
+  position: fixed;
+  width: 100%;
+  padding: 8px;
+  padding-left:  10px;
+  padding-right: 10px;
+  margin-top: -4px;
+  overflow: hidden;
+  background-color: var(--link-preview-background-l);
+  box-shadow: 0 4px 8px 0 #00000060;
+  text-wrap: nowrap;
+  text-overflow: ellipsis;
+  font-size: 24px;
+  color: var(--link-preview-text-l);
+  font-family: sans-serif;
+  font-weight: normal;;
+  opacity: 1;
+  transition: opacity 0.2s ease-out;
+  z-index: 9999;
+  pointer-events: none;
+}
+#link-preview.dark {
+  background-color: var(--link-preview-background-d);
+  color: var(--link-preview-text-d);
+}
+
+#link-preview .hostname {
+  color: var(--link-preview-text-domain-l);
+}
+#link-preview.dark .hostname {
+  color: var(--link-preview-text-domain-d);
+}
+
+#link-preview.hidden {
+  opacity: 0;
+}

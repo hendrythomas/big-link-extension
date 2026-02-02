@@ -1,0 +1,63 @@
+:root {
+  --background-l:    white;
+  --button-hover-l:  #D4D4D4;
+  --button-active-l: #B2B2B2;
+  --text-l:          black;
+  --background-d:    #202020;
+  --button-hover-d:  #464646;
+  --button-active-d: #646464;
+  --text-d:   white;
+}
+
+html, body {
+  margin: 0;
+  font-size: 14px;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+  background-color: var(--background-l);
+  user-select: none;
+}
+.menu.dark {
+  background-color: var(--background-d);
+}
+
+.menu .menu-item {
+  width: calc(100% - 8px);
+  padding: 5px;
+  margin: 4px;
+  border-radius: 5px;
+  color: var(--text-l);
+}
+.menu .menu-item:not(:first-child) {
+  margin-top: 0;
+}
+.menu.dark .menu-item {
+  color: var(--text-d);
+}
+.menu .menu-item:hover {
+  background-color: var(--button-hover-l);
+}
+.menu.dark .menu-item:hover {
+  background-color: var(--button-hover-d);
+}
+.menu .menu-item:active {
+  background-color: var(--button-active-l);
+}
+.menu.dark .menu-item:active {
+  background-color: var(--button-active-d);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button, a {
+  all: unset;
+  box-sizing: border-box;
+}
